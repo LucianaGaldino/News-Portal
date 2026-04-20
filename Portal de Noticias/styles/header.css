@@ -1,0 +1,144 @@
+﻿/* MAIN HEADER */
+.main-header {
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--stroke-color);
+  padding: 24px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.header-container {
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo img {
+  height: 22px;
+  letter-spacing: 0.1em;
+}
+
+.header-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: filter 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.header-button:hover {
+  filter: brightness(1.5);
+}
+
+.header-button img {
+  width: 24px;
+  height: 24px;
+}
+
+/* SECTION HEADER */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--stroke-color);
+}
+
+.section-header h2 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--text-color-primary);
+}
+
+.section-header .link-button {
+  color: var(--brand-color-light);
+  font-size: 14px;
+}
+
+.section-header .link-button:hover {
+  filter: brightness(1.2);
+  color: var(--brand-color-light);
+}
+
+.section-header .link-button img {
+    width: 16px;
+    height: 16px;
+}
+
+/* CHECKBOXES */
+.menu-checkbox,
+.search-checkbox {
+  display: none;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  position: absolute;
+  top: 100%;
+  right: 32px;
+  background-color: var(--bg-color);
+  border: 1px solid var(--stroke-color);
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 1001;
+}
+
+#search-toggle:checked ~ .header-container .search-bar {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  color: var(--text-color-primary);
+  font-family: var(--font-family-primary);
+  font-size: 14px;
+  outline: none;
+  width: 200px;
+}
+
+.search-submit {
+  background: transparent;
+  border: none;
+  color: var(--brand-color-light);
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.search-submit:hover {
+  color: var(--brand-color-dark);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+  .main-header .header-button span {
+    display: none;
+  }
+
+  .main-header .header-container {
+    padding: 0 24px;
+  }
+
+  .search-bar {
+    right: 24px;
+    width: calc(100vw - 48px);
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}

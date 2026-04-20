@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/section-header.css">
+    <link rel="stylesheet" href="styles/news-card.css">
+    <link rel="stylesheet" href="styles/featured-news.css">
+    <link rel="stylesheet" href="styles/most-read.css">
+    <link rel="stylesheet" href="styles/article-section.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <input type="checkbox" id="search-toggle" class="search-checkbox">
+        <div class="header-container">
+            <label for="menu-toggle" class="header-button menu-button"><img src="assets/icons/List.svg" alt="Menu"></label>
+            <a href="index.html" class="logo"><img src="assets/icons/TechNews.svg" alt="Logo Tech News"></a>
+            <label for="search-toggle" class="header-button search-button"><img src="assets/icons/MagnifyingGlass.svg" alt="Buscar"></label>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar notícias..." class="search-input">
+                <button type="submit" class="search-submit">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul>
+                <li><a href="#">Inteligência Artificial</a></li>
+                <li><a href="#">Blockchain</a></li>
+                <li><a href="#">Hologramas</a></li>
+                <li><a href="#">Internet</a></li>
+                <li><a href="#">Vestíveis</a></li>
+                <li><a href="#">Realidade Aumentada</a></li>
+                <li><a href="#">Realidade Virtual</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="featured-news">
+             <div class="featured-container">
+                <article class="featured-card-large"><img src="assets/imagens/Image 01.png" alt="Robô humanoide."><div class="card-content"><span class="content-tag">Robótica</span><h2>Robôs Humanoides Revolucionam o Lar: O Futuro Já Chegou!</h2></div></article>
+                <div class="small-cards-container">
+                    <article class="news-card"><img src="assets/imagens/Image 05.png" alt="Crianças com VR."><div class="card-content"><span class="content-tag">Realidade Virtual</span><h3>Realidade Virtual nas Escolas: Educação do Amanhã Hoje</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 02.png" alt="Smartphone com holograma."><div class="card-content"><span class="content-tag">Hologramas</span><h3>Smartphone Holográfico: Projeções 3D no Seu Bolso</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 04.png" alt="Mulher com vestíveis."><div class="card-content"><span class="content-tag">Vestíveis</span><h3>Relógios Inteligentes: Saúde e Tecnologia no Pulso</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 03.png" alt="Internet 6G."><div class="card-content"><span class="content-tag">Internet</span><h3>Internet 6G: Velocidade Inimaginável para Todos</h3></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="most-read">
+            <div class="most-read-container">
+                <div class="section-header">
+                    <h2>Mais lidas da semana</h2>
+                    <a href="#" class="link-button">
+                        <span>Ver tudo</span>
+                        <img src="assets/icons/ArrowRight.svg" alt="Seta para a direita">
+                    </a>
+                </div>
+                <div class="most-read-grid">
+                    <article class="news-card"><img src="assets/imagens/Image 08.png" alt="Jovem com console VR."><div class="card-content"><span class="content-tag">Realidade Virtual</span><h3>Consoles VR de Última Geração: Imersão Total</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 06.png" alt="Veículo voador."><div class="card-content"><span class="content-tag">Veículos</span><h3>Veículos Voadores: Mobilidade Aérea Sustentável</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 09.png" alt="Satélite de internet."><div class="card-content"><span class="content-tag">Internet</span><h3>Satélites de Internet: Conectividade Global Sem Fronteiras</h3></div></article>
+                    <article class="news-card"><img src="assets/imagens/Image 07.png" alt="Videoconferência com holograma."><div class="card-content"><span class="content-tag">Hologramas</span><h3>Videoconferências Holográficas: Reuniões em 3D</h3></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section">
+            <div class="article-section-container">
+                <div class="article-feed">
+                    <div class="feed-header"> 
+                        <h2>Destaques de Inteligência Artificial</h2>
+                    </div>
+                    <div class="article-list">
+                        <article class="article-list-item">
+                            <div class="article-content"><span class="content-tag">Inteligência Artificial</span><h3>IA e VR: Experiências Imersivas Personalizadas</h3><p>Descubra como a combinação de inteligência artificial e realidade virtual está criando mundos virtuais adaptados às suas preferências, revolucionando entretenimento e terapia.</p></div>
+                            <img src="assets/imagens/Image 10.png" alt="Mulher usando óculos de realidade virtual.">
+                        </article>
+                        <article class="article-list-item">
+                            <div class="article-content"><span class="content-tag">Robótica</span><h3>Robôs Assistentes: Companheiros para Idosos e Deficientes</h3><p>Novos robôs humanoides estão sendo desenvolvidos para oferecer suporte diário, desde tarefas domésticas até companhia emocional, melhorando a qualidade de vida.</p></div>
+                            <img src="assets/imagens/Image 12.png" alt="Mão robótica e mão humana tocando um teclado.">
+                        </article>
+                        <article class="article-list-item">
+                            <div class="article-content"><span class="content-tag">Inteligência Artificial</span><h3>Apps de IA: Transformando o Dia a Dia com Inteligência</h3><p>Aplicativos inteligentes estão facilitando decisões cotidianas, desde planejamento financeiro até sugestões de saúde, tornando a tecnologia mais acessível.</p></div>
+                            <img src="assets/imagens/Image 11.png" alt="Duas pessoas sorrindo enquanto olham para um smartphone.">
+                        </article>
+                        <article class="article-list-item">
+                            <div class="article-content"><span class="content-tag">Tecnologia Móvel</span><h3>Tecnologia Móvel: Inovação nas Pontas dos Dedos</h3><p>Smartphones evoluem com recursos avançados de IA, hologramas e conectividade 6G, prometendo uma experiência móvel nunca vista.</p></div>
+                             <img src="assets/imagens/Image 13.png" alt="Mulher de óculos, sorrindo, enquanto usa seu smartphone.">
+                        </article>
+                    </div>
+                </div>
+
+                <aside class="sidebar">
+                    <div class="sidebar-widget">
+                        <div class="widget-header">
+                            <h4>Viu isso aqui?</h4>
+                            <a href="#" class="link-button">
+                                <span>Ver tudo</span>
+                                <img src="assets/icons/ArrowRight.svg" alt="Seta para a direita">
+                            </a>
+                        </div>
+                        <div class="widget-content">
+                             <a href="#" class="widget-article-item"><img src="assets/imagens/Image 14.png" alt="App de software ambiental."><div class="text-content"><span class="content-tag">Software</span><h5>Aplicativo de monitoramento...</h5></div></a>
+                             <a href="#" class="widget-article-item"><img src="assets/imagens/Image 15.png" alt="Óculos de VR."><div class="text-content"><span class="content-tag">Realidade Virtual</span><h5>Óculos de realidade virtual...</h5></div></a>
+                             <a href="#" class="widget-article-item"><img src="assets/imagens/Image 16.png" alt="Criptomoeda."><div class="text-content"><span class="content-tag">Criptomoedas</span><h5>Surge uma nova moeda digital...</h5></div></a>
+                             <a href="#" class="widget-article-item"><img src="assets/imagens/Image 17.png" alt="Drone de entregas."><div class="text-content"><span class="content-tag">Drones</span><h5>Empresas de e-commerce...</h5></div></a>
+                             <a href="#" class="widget-article-item"><img src="assets/imagens/Image 18.png" alt="Impressora 3D."><div class="text-content"><span class="content-tag">Impressão 3D</span><h5>Tecnologia inovadora permite...</h5></div></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
