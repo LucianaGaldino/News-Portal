@@ -6,6 +6,8 @@ Implementação de uma single-page layout para um portal de notícias de tecnolo
 
 O objetivo principal deste projeto foi criar uma aplicação web estática e funcional para um portal de notícias. O foco esteve na implementação visual precisa, na criação de uma base de código limpa, manutenível e escalável, utilizando as melhores práticas de desenvolvimento front-end.
 
+Link do Projeto: https://newsportalluciana.netlify.app/
+
 ### 2. Funcionalidades Principais
 
 - **Layout Responsivo:** A interface se adapta a diferentes viewports, de desktops a dispositivos móveis.
@@ -57,6 +59,8 @@ Desenvolvido como um projeto pessoal para prática de desenvolvimento web.
 # Tech News Portal (English Version)
 
 Implementation of a single-page layout for a technology news portal, developed with a focus on semantic HTML and modular, responsive CSS architecture.
+
+Link Project: https://newsportalluciana.netlify.app/
 
 ### 1. Overview
 
